@@ -13,6 +13,13 @@ body{
     overflow-x: hidden;
 }
 
+.full-wrapper{
+    width: 96.5%;
+    max-width: 1390px;
+    margin: 0 auto;
+
+}
+
 .index-nav{
     display: flex;
 }
@@ -28,17 +35,20 @@ hr.green{
 
 header{
     display: grid;
+    justify-content: center;
+    object-fit: cover;
 }
  
 header ul{
     display: flex;
+    align-items: center;
 }
 
 header a{
     font-size: 36px;
     color: black;
     text-decoration: underline;
-    margin-right: 200px;
+    margin-right: 48px;
 }
 
 header hr.virticle{
@@ -48,7 +58,9 @@ header hr.virticle{
 }
 
 hr.horizontal{
-    width: 1392px;
+    width: 98.5%;
+    max-width: 1390;
+    margin: 0 auto;
     height: 1.5px;
     background-color: black;
 }
@@ -57,23 +69,25 @@ section.hero h1{
     font-size: 80px;
     justify-self: center;
 }
-
 .hero-container{
     position: relative;
     width: 96.5%;
+    justify-content: center;
     margin: auto;
 }
 
 .hero-img{
     width: 100%;
-    height: 745px;
+    height: fit-content;
     z-index: -2;
+    object-fit: cover
 }
 
 .overlay-container{
     position: absolute;
     right: 30px;
     top: 0px;
+    margin: 0 auto;
 }
 
 .overlay-box{
@@ -84,9 +98,12 @@ section.hero h1{
 
 
 
-svg.overlay-box{
+div.overlay-box{
     z-index: 0;
-    height: max-content;
+    width: 100%;
+    height: 95vh;
+    background-color: black;
+    opacity: 65%;
 }
 
 div.featured-button-container{
@@ -136,9 +153,11 @@ article#city-attractions hr.green{
 
 .city-attractions-cards{
     position: relative;
-    display: flex;
+    display: grid;
     width: 96.5%;
+    grid-template-columns: repeat(3, 1fr);
     justify-content:space-between;
+    gap: 56px;
     margin: auto;
 }
 
@@ -209,4 +228,24 @@ footer li a{
     font-size: 36px;
     color: black;
     gap: 10%;
+}
+
+
+@media (max-width: 400px) {
+    header a {
+        margin-right: 24px;
+        font-size: 20px;
+    }
+    .index-nav{
+    display: grid;
+    }
+
+    section.hero h1 {
+        font-size: 40px;
+    }
+
+    .city-attractions-cards{
+    grid-template-rows: repeat(3, 1fr);
+    }
+
 }
