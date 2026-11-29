@@ -1,19 +1,44 @@
 @import url('https://fonts.googleapis.com/css2?family=Anonymous+Pro:ital,wght@0,400;0,700;1,400;1,700&display=swap');
 
-h1, p, h2{
+h1, p, h2, h3{
     font-family: "Anonymous Pro", monospace;
     font-weight: 400;
     font-style: normal;
 }
 
-body{
 
+body{
+    
     background-color: #FAFAFC;
     overflow-x: hidden;
 }
 
+.index-nav{
+    display: flex;
+}
+
+ul{
+    list-style-type: none;
+}
+
+hr.green{
+    background-color: #90BD2A;
+    height: 2px;
+}
+
 header{
     display: grid;
+}
+ 
+header ul{
+    display: flex;
+}
+
+header a{
+    font-size: 36px;
+    color: black;
+    text-decoration: underline;
+    margin-right: 200px;
 }
 
 header hr.virticle{
@@ -22,8 +47,49 @@ header hr.virticle{
     background-color: black;
 }
 
-header hr.horizontal{
+hr.horizontal{
     width: 1392px;
     height: 2px;
     background-color: black;
+}
+
+section.hero h1{
+    font-size: 80px;
+    justify-self: center;
+}
+
+.hero-container{
+    position: relative;
+    width: 1328px;
+    margin: auto;
+}
+
+.hero-img{
+    width: 100%;
+    z-index: -2;
+}
+
+.overlay-container{
+    position: absolute;
+    right: 30px;
+    top: 0px;
+}
+
+.overlay-box{
+    position: absolute;
+    display: flex;
+    opacity: 60%;
+}
+
+svg{
+    z-index: 0;
+}
+
+.overlay-container p{
+    position: relative;
+    z-index: 100;
+    max-width: 578px;
+    font-size: 36px;
+    color: white;
+    margin: 25% 0 0 10%;
 }
