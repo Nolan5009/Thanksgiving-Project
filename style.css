@@ -84,9 +84,31 @@ section.hero h1{
 
 
 
-svg{
+svg.overlay-box{
     z-index: 0;
     height: max-content;
+}
+
+div.featured-button-container{
+    position: absolute;
+    width: 280PX;
+    height: 86px;
+    bottom: 48px;
+    right: 48px;
+}
+svg.featured-button{
+    position: absolute;
+    right: 0;
+    top: 0;
+}
+
+div.featured-button-container p{
+    color: white;
+    font-size: 32px;
+    position: relative;
+    margin: 0;
+    text-align: center;
+    align-items: center;
 }
 
 .overlay-container p{
