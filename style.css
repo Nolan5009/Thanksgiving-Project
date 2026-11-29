@@ -161,3 +161,30 @@ section.featured-information p{
     font-size: 32px;
     max-width: 601px;
 }
+
+footer{
+    display: flex;
+    max-width: 96.5%;
+    justify-content: space-between;
+}
+
+footer h3{
+    font-size: 48px;
+    margin-bottom: 1%;
+}
+
+footer ul.images-links hr{
+    margin-left: 10%;
+    max-width: 40%;
+}
+
+footer ul.information-links hr{
+    margin-left: 15%;
+    max-width: 90%;
+}
+
+footer li a{
+    font-size: 36px;
+    color: black;
+    gap: 10%;
+}
