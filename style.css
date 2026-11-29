@@ -103,9 +103,9 @@ svg.featured-button{
 }
 
 div.featured-button-container p{
+    position: relative;
     color: white;
     font-size: 32px;
-    position: relative;
     margin: 0;
     text-align: center;
     align-items: center;
