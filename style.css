@@ -60,12 +60,13 @@ section.hero h1{
 
 .hero-container{
     position: relative;
-    width: 1328px;
+    width: 96.5%;
     margin: auto;
 }
 
 .hero-img{
     width: 100%;
+    height: 745px;
     z-index: -2;
 }
 
@@ -81,8 +82,11 @@ section.hero h1{
     opacity: 60%;
 }
 
+
+
 svg{
     z-index: 0;
+    height: max-content;
 }
 
 .overlay-container p{
@@ -92,4 +96,34 @@ svg{
     font-size: 36px;
     color: white;
     margin: 25% 0 0 10%;
+}
+
+article h2{
+    font-size: 56px;
+    margin-left: 3%;
+}
+
+article hr.green{
+    margin-left: 5%;
+    width: 40%;
+}
+
+
+.city-attractions-cards{
+    position: relative;
+    display: flex;
+    width: 96.5%;
+    justify-content:space-between;
+    margin: auto;
+}
+
+.city-attractions-cards h3{
+    justify-self: center;
+    font-size: 36px;
+    max-width: 405px;
+}
+
+.city-attractions-cards p{
+    font-size: 32px;
+    max-width: 405px;
 }
