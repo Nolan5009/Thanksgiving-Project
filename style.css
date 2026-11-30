@@ -57,9 +57,13 @@ header hr.virticle{
     background-color: black;
 }
 
+.nav-list{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
 hr.horizontal{
     width: 98.5%;
-    max-width: 1390;
     margin: 0 auto;
     height: 1.5px;
     background-color: black;
@@ -85,7 +89,7 @@ section.hero h1{
 
 .overlay-container{
     position: absolute;
-    right: 30px;
+    right: 0px;
     top: 0px;
     margin: 0 auto;
 }
@@ -101,7 +105,7 @@ section.hero h1{
 div.overlay-box{
     z-index: 0;
     width: 100%;
-    height: 95vh;
+    height: 90vh;
     background-color: black;
     opacity: 65%;
 }
@@ -111,7 +115,7 @@ div.featured-button-container{
     width: 280PX;
     height: 86px;
     bottom: 48px;
-    right: 48px;
+    right: 36px;
 }
 svg.featured-button{
     position: absolute;
@@ -180,11 +184,12 @@ article#featured hr.green{
 }
 
 .featured-img-container{
-    display: flex;
+    display: grid;
     width: 96.5%;
     justify-content: center;
     margin: auto;
     margin-bottom: 10vh;
+    grid-template-columns: 1fr 1fr;
 }
 
 .featured-img-container section.featured-information{
@@ -204,9 +209,10 @@ section.featured-information p{
 }
 
 footer{
-    display: flex;
+    display: grid;
     max-width: 96.5%;
     justify-content: space-between;
+    grid-template-columns: 2fr  2fr 1fr;
 }
 
 footer h3{
@@ -221,7 +227,7 @@ footer ul.images-links hr{
 
 footer ul.information-links hr{
     margin-left: 15%;
-    max-width: 90%;
+    max-width: 60%;
 }
 
 footer li a{
@@ -231,21 +237,67 @@ footer li a{
 }
 
 
-@media (max-width: 400px) {
-    header a {
-        margin-right: 24px;
-        font-size: 20px;
-    }
+@media (max-width: 391px) {
     .index-nav{
     display: grid;
+    }
+
+    p{
+      font-size: 24px !important; 
+    }
+
+    .virticle{
+        display: none;
+    }
+
+    .overlay-container, div.featured-button-container {
+    position: relative;
+    width: 100%;
+    margin: 5px 0px;
+    justify-self: center;
+    right: auto;
+    bottom: auto;
+    
+  } 
+
+  .overlay-box{
+        height: 35vh !important;
+  }
+
+  .overlay-container p{
+    margin: 0px;
+  }
+
+    .hero-img{
+        height: 300px;
     }
 
     section.hero h1 {
         font-size: 40px;
     }
 
-    .city-attractions-cards{
-    grid-template-rows: repeat(3, 1fr);
+    footer, .nav-list{
+    grid-template-columns: 1fr !important;
+    justify-self: center;
+    gap: 32px;
+    width:  96.5% !important;
+    margin: auto;
     }
+
+    .featured-img-container, .city-attractions-cards{
+        display: flex;
+    flex-direction: column;
+    width: 96.5% !important;
+    margin: auto;
+    }
+
+    section.featured-information h3, .featured-information p, .city-attractions-cards img {
+    max-width: 100%;
+    width: 100%;
+  }
+
+  .featured-img-container img{
+    max-width: max-content;
+  }
 
 }
